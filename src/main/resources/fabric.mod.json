@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "resell_every_minute",
+  "version": "${version}",
+  "name": "Resell Every Minute",
+  "description": "Sends /ah resell once every 60 seconds while enabled.",
+  "authors": ["ChatGPT"],
+  "environment": "client",
+  "entrypoints": {"client": ["com.example.resell.ResellEveryMinute"]},
+  "depends": {"fabricloader": ">=0.16.10", "minecraft": "1.21.4", "fabric-api": "*", "java": ">=21"}
+}
