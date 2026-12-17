@@ -8,7 +8,7 @@ import net.minecraft.text.Text;
 import org.lwjgl.glfw.GLFW;
 
 public class ResellEveryMinute implements ClientModInitializer {
-    private static final int INTERVAL_TICKS = 20 * 60;
+    private static final int INTERVAL_TICKS = 20 * 10;
     private static int ticks = 0;
     private static boolean enabled = false;
     private static KeyBinding toggleKey;
